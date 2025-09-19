@@ -1,0 +1,89 @@
+body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f4f4f9;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .card {
+            background: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #6c63ff;
+            margin-bottom: 15px;
+            object-fit: cover;
+            padding: 2px;
+        }
+
+        .card h2 {
+            margin: 10px 0 5px;
+            font-size: 22px;
+            color: #333;
+        }
+
+        .card h4 {
+            margin: 0;
+            color: #6c63ff;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .card p {
+            margin: 15px 0;
+            color: #555;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: center;
+        }
+        
+
+        .bio {
+            margin-top: 15px;
+            font-size: 13px;
+            color: #444;
+            background: #f9f9ff;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: justify;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            font-size: 20px;
+            color: #6c63ff;
+            transition: color 0.3s ease;
+            text-decoration: none;
+        }
+
+        .card .social-links a img {
+            width: 24px;
+            height: 24px;
+            border: 2px #6c63ff solid;
+            padding: 2px;
+        }
+
+        .social-links a img:hover {
+            background-color: aqua;
+        }
